@@ -1,0 +1,31 @@
+# Ignore unnecessary files from npm package
+
+# Git & Metadata
+.git
+.gitignore
+.npmignore
+
+# Dev dependencies
+node_modules/
+coverage/
+dist/
+tests/
+__tests__/
+.vscode/
+.idea/
+*.log
+*.tgz
+
+# Docs not needed in the package
+CONTRIBUTING.md
+TODO.md
+screenshots/
+assets/
+notes/
+
+# Local configs
+.env
+.env.*
+
+# Keep essential files only
+# (npm always includes package.json, README.md, LICENSE automatically)

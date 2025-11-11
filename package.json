@@ -1,0 +1,28 @@
+{
+  "name": "bit-arcade",
+  "version": "1.0.0",
+  "description": "A retro terminal arcade platform made by pushkarscripts. Play mini games in your terminal.",
+  "type": "module",
+  "bin": {
+    "bit-arcade": "./bin/bit-arcade.js",
+    "bit-arcade-check-flossum": "./bin/check-flossum.js"
+  },
+  "scripts": {
+    "start": "node ./bin/bit-arcade.js",
+    "demo": "node ./examples/demo.js",
+    "check:flossum": "node ./bin/check-flossum.js"
+  },
+  "keywords": [
+    "cli",
+    "terminal",
+    "games",
+    "ascii",
+    "flossum",
+    "animation"
+  ],
+  "author": "pushkarscripts",
+  "license": "MIT",
+  "dependencies": {
+    "flossum": "^1.1.1"
+  }
+}

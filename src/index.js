@@ -1,0 +1,9 @@
+export { mainMenu } from './cli/menu.js';
+export { playSnake } from './games/snake/index.js';
+export { playWordle } from './games/wordle/index.js';
+export { playTetris } from './games/tetris/index.js';
+export { playSpaceInvaders } from './games/space-invaders/index.js';
+export { playRPS } from './games/rps/index.js';
+export { play2048 } from './games/2048/index.js';
+export { playPong } from './games/pong/index.js';
+export { playAsciiRacer } from './games/ascii-racer/index.js';

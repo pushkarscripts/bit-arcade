@@ -1,0 +1,16 @@
+Bit-Arcade by pushkarscripts
+Copyright (c) 2025 Pushkar Singh
+
+This product includes software developed by Pushkar Singh ("pushkarscripts") 
+and open source contributors.
+
+Bit-Arcade uses or may include open source components under compatible licenses, including:
+- Flossum (MIT License) — Terminal animation library.
+- Node.js standard libraries — (Copyright Node.js contributors).
+- Other transitive npm packages, each under their respective open source licenses.
+
+Use of the Bit-Arcade name and logo for derived works should include the following attribution:
+  "Based on Bit-Arcade by pushkarscripts (https://github.com/pushkarscripts/bit-arcade)"
+
+Distributed under the MIT License.
+A copy of the license is provided in the LICENSE file.
